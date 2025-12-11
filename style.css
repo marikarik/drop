@@ -7,8 +7,8 @@
 }
 
 #draggable {
-    width: 100px;
-    height: 100px;
+    width: 200px;
+    height: auto;
     position: absolute;
     top: 0;
     left: 0;
